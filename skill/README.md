@@ -1,6 +1,10 @@
 # Tài liệu chi tiết – skill `ho-so-cad-trien-khai`
 
-**Phiên bản tài liệu: v1 (2026-11-28)**. SKILL.md ghi cùng số phiên bản; khi sửa file ở đây thì tăng số phiên bản ở cả hai nơi.
+**Phiên bản tài liệu: v2 (2026-12-03)**. SKILL.md ghi cùng số phiên bản; khi sửa file ở đây thì tăng số phiên bản ở cả hai nơi.
+
+Lịch sử phiên bản:
+- v2 (2026-12-03): SKILL.md thêm chế độ Revit và đồng bộ CAD–Revit (mục 0, 3.14, phân loại kiểm tra ở mục 4); các quy định CAD giữ nguyên. Repo hiện chỉ có chuẩn CAD, chưa có template/family Revit.
+- v1 (2026-11-28): bản đầu.
 
 Skill tự tải repo này ở đầu mỗi lần lập/sửa hồ sơ. SKILL.md chứa quy trình và các quy định bắt buộc; các file dưới đây là phần chi tiết, chỉ đọc file liên quan đến việc đang làm.
 
@@ -16,6 +20,7 @@ Skill tự tải repo này ở đầu mỗi lần lập/sửa hồ sơ. SKILL.md
 | `mau_DD_nha_nhieu_tang.md` | Mẫu hồ sơ DD nội thất nhà nhiều tầng: đánh số, 10 mặt bằng chủ đề, đặt chú thích, gói WC, tờ đồ gỗ/cửa | Hồ sơ DD nội thất nhà nhiều tầng |
 
 Thư mục khác:
+- `CAD_Blocks_Library.dxf` / `CAD_Blocks_Library.dwg` (gốc repo): thư viện block trang thiết bị, đồ nội thất; chỉ dùng khi Tung đồng ý và đã duyệt từng block (SKILL.md mục 3.12).
 - `scripts/lt_fix.py`: chuẩn hoá linetype (mẫu ISO mm, LTSCALE 0.3, PLINEGEN). `python3 -I lt_fix.py in.dxf out.dxf 0.3`
 - `scripts/pdf_render.py`: xuất PDF xem trước bằng ezdxf, đã vá lỗi nét trong viewport, ẩn layer không in. `python3 -I pdf_render.py in.dxf out.pdf [layout ...]`
 - `img/mui_ten_leader.png`, `img/ky_hieu_mat_cat.png`: hình chuẩn để đối chiếu.
