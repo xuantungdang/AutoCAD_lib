@@ -24,6 +24,7 @@ Thư mục khác:
 - `scripts/lt_fix.py`: chuẩn hoá linetype (mẫu ISO mm, LTSCALE 0.3, PLINEGEN). `python3 -I lt_fix.py in.dxf out.dxf 0.3`
 - `scripts/pdf_render.py`: xuất PDF xem trước bằng ezdxf, đã vá lỗi nét trong viewport, ẩn layer không in. `python3 -I pdf_render.py in.dxf out.pdf [layout ...]`
 - `img/mui_ten_leader.png`, `img/ky_hieu_mat_cat.png`: hình chuẩn để đối chiếu.
+- `img/xtended_logo.png`: logo xtended cho dải chân tờ K04, chỉ dùng khi Tung chọn đưa logo vào khung tên (`khung_ten_sheet_set.md` mục 1).
 
 Quy tắc sửa tài liệu:
 - Quy định áp dụng cho mọi hồ sơ: sửa trong SKILL.md (qua thẻ đề xuất). Chi tiết tra cứu: sửa file ở đây.

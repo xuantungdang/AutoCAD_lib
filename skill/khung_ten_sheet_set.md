@@ -11,14 +11,16 @@
     - Cột 2: bộ môn (KIẾN TRÚC, NỘI THẤT…) / số tờ (A002) / lần sửa đổi (REV 00).
     - Cột 3: tên tờ (DANH MỤC BẢN VẼ & GHI CHÚ CHUNG) / hạng mục (KIOSK K04 - BAKERY) / ngày sửa đổi hiện hành của tờ (dd/mm/yy).
     - Cột 4: giai đoạn (vd THIẾT KẾ CHI TIẾT ĐIỂN HÌNH) / NGÀY PHÁT HÀNH: dd/mm/yy / TỶ LỆ: 1:xx (ghi "-" khi tờ nhiều tỷ lệ hoặc không tỷ lệ; tỷ lệ từng hình ghi ở tên hình).
-  - **Dải chân tờ (footer)**: đường kẻ ngang mảnh tại y = 400 mm (cách mép dưới 20 mm). Bên trái 2 dòng chữ ≈ 2 mm: "KÍCH THƯỚC GHI BẰNG mm, CAO ĐỘ GHI BẰNG m. KHÔNG ĐO TRÊN BẢN VẼ." / "TÊN DỰ ÁN | ĐỊA ĐIỂM". Bên phải: **số tờ cỡ lớn** (cao ≈ 6 mm), căn phải tại x = 285.
+  - **Dải chân tờ (footer)** (Tung 25/12/2026): đường kẻ ngang mảnh tại y = 400 mm (cách mép dưới 20 mm). Bên phải: **số tờ cỡ lớn** (cao ≈ 6 mm), căn phải tại x = 285. Bên trái **không ghi chữ**: bỏ dòng "KÍCH THƯỚC GHI BẰNG mm, CAO ĐỘ GHI BẰNG m. KHÔNG ĐO TRÊN BẢN VẼ." (hồ sơ chuyên môn không ghi điều ai cũng hiểu; không chuyển câu này sang ghi chú chung) và bỏ dòng "TÊN DỰ ÁN | ĐỊA ĐIỂM" (trùng header).
+    - **Có logo** (Tung chọn ở bước hỏi đầu, SKILL.md mục 1 bước 2): logo xtended `img/xtended_logo.png` đặt ở góc trái dải chân tờ, sát lề x = 12, trong dải giữa đường kẻ y = 400 và viền khung. Phần chữ logo cao ≈ 5 mm (rộng ≈ 29 mm), đáy chữ thẳng đáy số tờ cỡ lớn. PNG 320 × 132 px nền trong suốt, phần chữ chiếm ≈ 298 × 52 px (tính tỷ lệ theo phần chữ, không theo khung ảnh). CAD: IMAGE trên layer `TBLK`, IMAGEFRAME = 0, đường dẫn tương đối, gửi kèm PNG trong gói bàn giao. Revit: ảnh đặt trong family khung tên. Không tự vẽ lại logo.
+    - **Không logo**: để trống góc trái, chỉ còn số tờ cỡ lớn.
   - Vùng vẽ nằm giữa y = 24 và y = 400, x = 12 đến 285. Viewport không được lấn ra ngoài vùng này.
-  - Khung tên mặc định không có logo, tên đơn vị, chữ ký. Font theo SKILL.md mục 3.3.
+  - Khung tên mặc định không có tên đơn vị, chữ ký; logo chỉ có khi Tung chọn (xem footer). Font theo SKILL.md mục 3.3.
   - Tờ bìa dùng cùng khung tên, nội dung: phối cảnh lớn + khối chữ góc dưới trái (HỒ SƠ / giai đoạn / tên công trình cỡ lớn / mô tả hạng mục / địa điểm / NGÀY PHÁT HÀNH / LẦN PHÁT HÀNH).
   - Đánh số tờ theo mẫu K04: A0xx tờ chung (A001 bìa, A002 danh mục & ghi chú chung), C1xx phối cảnh/3D, A1xx mặt bằng, A2xx mặt đứng, A3xx mặt cắt, A4xx chi tiết, A9xx bảng thống kê.
 - Giai đoạn (DESIGNSTATUS): ghi đúng tên giai đoạn Tung yêu cầu (ví dụ "THIẾT KẾ CHI TIẾT ĐIỂN HÌNH"), không tự đặt "THIẾT KẾ THI CÔNG" hay giữ giá trị mẫu.
 - Địa điểm phải ghi rõ (ví dụ "PHÚ QUỐC, VIỆT NAM"). Không để trống hay "........", "####".
-- Không tự thêm tên đơn vị, địa chỉ, website, điện thoại, logo nào nếu Tung không cung cấp (logo xtended chỉ có khi Tung yêu cầu dùng khung tên master). Không mượn branding từ file mẫu của bên khác.
+- Không tự thêm tên đơn vị, địa chỉ, website, điện thoại, logo nào nếu Tung không cung cấp (logo xtended chỉ có khi Tung chọn đưa vào khung tên, hoặc khi dùng khung tên master). Không mượn branding từ file mẫu của bên khác.
 - Đường gạch dưới giữa tên hình vẽ và tỷ lệ phải **dài đúng bằng text tên hình vẽ**. Nên dùng MTEXT có gạch chân (\L…\l) để khớp với mọi font.
 - Chú giải ký hiệu tag chỉ ghi tên loại đối tượng (vd "Vật liệu", "Đồ rời", "Đèn chiếu sáng"). Không ghi mô tả hình dạng tag trên bản vẽ.
 - Ghi chú chung không ghi "Hồ sơ lập từ mô hình 3D…", "kích thước đo trên mô hình". Mọi ghi chú, bảng, mô tả vật liệu không dùng cụm "… theo mô hình (3D)": hồ sơ triển khai ghi thông số như thông số thiết kế.
